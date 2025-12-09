@@ -21,7 +21,7 @@ const About: React.FC = () => {
                  
                  {/* Stat Card */}
                  <div className="absolute -bottom-6 -right-6 lg:right-[-20px] bg-slate-800 border border-slate-700 text-white p-6 rounded-xl shadow-xl z-20 max-w-[200px]">
-                    <p className="text-4xl font-bold text-brand-400 mb-1">5+</p>
+                    <p className="text-4xl font-bold text-brand-400 mb-1">1+</p>
                     <p className="text-sm text-slate-300 font-medium">Years of Delivering Excellence</p>
                  </div>
               </div>

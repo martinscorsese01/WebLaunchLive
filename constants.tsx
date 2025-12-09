@@ -1,13 +1,20 @@
-import { 
-  Layout, 
-  Code2, 
-  ShoppingCart, 
-  Palette, 
-  Rocket, 
-  Search, 
-  Smartphone 
+import {
+  Layout,
+  Code2,
+  ShoppingCart,
+  Palette,
+  Rocket,
+  Search,
+  Smartphone,
 } from 'lucide-react';
 import { Service, Project, Testimonial, NavLink } from './types';
+
+const pureservicesImg = new URL('./tilepictures/pureservices.jpg', import.meta.url).href;
+const vanillapodImg = new URL('./tilepictures/vanillapod.jpg', import.meta.url).href;
+const tile3Img = new URL('./tilepictures/3.jpg', import.meta.url).href;
+const tile4Img = new URL('./tilepictures/4.jpg', import.meta.url).href;
+const tile5Img = new URL('./tilepictures/5.jpg', import.meta.url).href;
+const tile6Img = new URL('./tilepictures/6.jpg', import.meta.url).href;
 
 export const NAV_LINKS: NavLink[] = [
   { label: 'Home', href: '#home' },
@@ -59,51 +66,51 @@ export const SERVICES: Service[] = [
 export const PROJECTS: Project[] = [
   {
     id: 1,
-    title: 'FinTech Dashboard',
-    category: 'Web App',
-    image: 'https://picsum.photos/seed/finance/800/600',
-    tags: ['React', 'Dashboard', 'Finance'],
+    title: 'Pure Services',
+    category: 'Home Services',
+    image: pureservicesImg,
+    tags: ['Home', 'Repairs', 'Services'],
     url: 'https://pureservicesdale.vercel.app/',
   },
   {
     id: 2,
-    title: 'Luxe Interiors',
-    category: 'E-commerce',
-    image: 'https://picsum.photos/seed/interiors/800/600',
-    tags: ['Shopify', 'Design', 'Retail'],
+    title: 'The Vanilla Pod',
+    category: 'Cafe & Patisserie',
+    image: vanillapodImg,
+    tags: ['Cafe', 'Food', 'Local'],
     url: 'https://example.com/luxe-interiors',
   },
   {
     id: 3,
-    title: 'HealthPlus',
-    category: 'Corporate Site',
-    image: 'https://picsum.photos/seed/health/800/600',
-    tags: ['Next.js', 'Healthcare', 'SEO'],
-    url: 'https://example.com/healthplus',
+    title: 'Merne at Lighthouse',
+    category: 'Restaurant',
+    image: tile3Img,
+    tags: ['Dining', 'Weddings', 'Events'],
+    url: 'https://www.merne.com.au/',
   },
   {
     id: 4,
-    title: 'Urban Coffee Co.',
-    category: 'Branding & Web',
-    image: 'https://picsum.photos/seed/coffee/800/600',
-    tags: ['Branding', 'Web Design', 'Local'],
-    url: 'https://example.com/urban-coffee',
+    title: 'Synergy Private Health',
+    category: 'Healthcare',
+    image: tile4Img,
+    tags: ['Wellness', 'Concierge Care', 'Health'],
+    url: 'https://www.synergyprivatehealth.com/',
   },
   {
     id: 5,
-    title: 'TechStart SaaS',
-    category: 'Landing Page',
-    image: 'https://picsum.photos/seed/tech/800/600',
-    tags: ['SaaS', 'Conversion', 'Modern'],
-    url: 'https://example.com/techstart-saas',
+    title: 'Youthful Medicine',
+    category: 'Aesthetics & Wellness',
+    image: tile5Img,
+    tags: ['Longevity', 'Aesthetics', 'Wellness'],
+    url: 'https://youthfulmedicine.com/',
   },
   {
     id: 6,
-    title: 'Nomad Travel',
-    category: 'Blog & Booking',
-    image: 'https://picsum.photos/seed/travel/800/600',
-    tags: ['Content', 'Booking System', 'Travel'],
-    url: 'https://example.com/nomad-travel',
+    title: 'Diamante',
+    category: 'Web3',
+    image: tile6Img,
+    tags: ['Privacy', 'Web3', 'SDK'],
+    url: 'https://www.diamante.io/',
   },
 ];
 

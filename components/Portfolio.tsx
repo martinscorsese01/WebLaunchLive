@@ -10,12 +10,9 @@ const Portfolio: React.FC = () => {
         <RevealOnScroll>
           <div className="flex flex-col md:flex-row justify-between items-end mb-12">
             <div className="max-w-2xl">
-              <h2 className="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">Selected Work</h2>
+              <h2 className="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">Our Work</h2>
               <h3 className="text-3xl md:text-4xl font-bold text-white">Crafted with Precision</h3>
             </div>
-            <a href="#contact" className="hidden md:flex items-center gap-2 text-slate-400 font-medium hover:text-brand-400 transition-colors">
-              View all projects <ArrowUpRight className="w-4 h-4" />
-            </a>
           </div>
         </RevealOnScroll>
 
@@ -61,11 +58,6 @@ const Portfolio: React.FC = () => {
           ))}
         </div>
 
-        <div className="mt-12 text-center md:hidden">
-             <a href="#contact" className="inline-flex items-center gap-2 text-slate-400 font-medium hover:text-brand-400 transition-colors">
-              View all projects <ArrowUpRight className="w-4 h-4" />
-            </a>
-        </div>
       </div>
     </section>
   );

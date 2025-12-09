@@ -16,10 +16,10 @@ const Hero: React.FC = () => {
         {/* Content */}
         <div className="flex-1 text-center lg:text-left">
           <RevealOnScroll>
-            <div className="inline-flex items-center px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-brand-400 text-sm font-medium mb-6">
+            {/* <div className="inline-flex items-center px-3 py-1 rounded-full bg-slate-900 border border-slate-800 text-brand-400 text-sm font-medium mb-6">
               <span className="flex h-2 w-2 rounded-full bg-brand-500 mr-2 animate-pulse"></span>
               Accepting New Projects for 2025
-            </div>
+            </div> */}
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight mb-6">
               Launch Your Vision into the <span className="text-transparent bg-clip-text bg-gradient-to-r from-brand-400 to-blue-500">Digital Stratosphere</span>
             </h1>
