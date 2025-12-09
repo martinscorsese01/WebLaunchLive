@@ -63,6 +63,7 @@ export const PROJECTS: Project[] = [
     category: 'Web App',
     image: 'https://picsum.photos/seed/finance/800/600',
     tags: ['React', 'Dashboard', 'Finance'],
+    url: 'https://pureservicesdale.vercel.app/',
   },
   {
     id: 2,
@@ -70,6 +71,7 @@ export const PROJECTS: Project[] = [
     category: 'E-commerce',
     image: 'https://picsum.photos/seed/interiors/800/600',
     tags: ['Shopify', 'Design', 'Retail'],
+    url: 'https://example.com/luxe-interiors',
   },
   {
     id: 3,
@@ -77,6 +79,7 @@ export const PROJECTS: Project[] = [
     category: 'Corporate Site',
     image: 'https://picsum.photos/seed/health/800/600',
     tags: ['Next.js', 'Healthcare', 'SEO'],
+    url: 'https://example.com/healthplus',
   },
   {
     id: 4,
@@ -84,6 +87,7 @@ export const PROJECTS: Project[] = [
     category: 'Branding & Web',
     image: 'https://picsum.photos/seed/coffee/800/600',
     tags: ['Branding', 'Web Design', 'Local'],
+    url: 'https://example.com/urban-coffee',
   },
   {
     id: 5,
@@ -91,6 +95,7 @@ export const PROJECTS: Project[] = [
     category: 'Landing Page',
     image: 'https://picsum.photos/seed/tech/800/600',
     tags: ['SaaS', 'Conversion', 'Modern'],
+    url: 'https://example.com/techstart-saas',
   },
   {
     id: 6,
@@ -98,6 +103,7 @@ export const PROJECTS: Project[] = [
     category: 'Blog & Booking',
     image: 'https://picsum.photos/seed/travel/800/600',
     tags: ['Content', 'Booking System', 'Travel'],
+    url: 'https://example.com/nomad-travel',
   },
 ];
 

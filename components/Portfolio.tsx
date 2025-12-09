@@ -22,7 +22,12 @@ const Portfolio: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {PROJECTS.map((project, index) => (
             <RevealOnScroll key={project.id} delay={index * 100}>
-              <div className="group relative rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 shadow-sm hover:shadow-xl hover:shadow-brand-900/10 transition-all duration-500 hover:-translate-y-1">
+              <a
+                href={project.url ?? '#'}
+                target={project.url ? '_blank' : undefined}
+                rel={project.url ? 'noopener noreferrer' : undefined}
+                className="group relative rounded-2xl overflow-hidden bg-slate-900 border border-slate-800 shadow-sm hover:shadow-xl hover:shadow-brand-900/10 transition-all duration-500 hover:-translate-y-1 block"
+              >
                 {/* Image Container */}
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <div className="absolute inset-0 bg-slate-950/20 group-hover:bg-slate-950/60 transition-all duration-300 z-10"></div>
@@ -51,7 +56,7 @@ const Portfolio: React.FC = () => {
                   <h4 className="text-xl font-bold text-white mb-1 group-hover:text-brand-400 transition-colors">{project.title}</h4>
                   <p className="text-sm text-slate-400">{project.category}</p>
                 </div>
-              </div>
+              </a>
             </RevealOnScroll>
           ))}
         </div>
