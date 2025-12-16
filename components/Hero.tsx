@@ -2,6 +2,8 @@ import React from 'react';
 import { ArrowRight, ChevronRight } from 'lucide-react';
 import RevealOnScroll from './RevealOnScroll';
 
+const heroImg = new URL('../sitepictures/astronaut.png', import.meta.url).href;
+
 const Hero: React.FC = () => {
   return (
     <section id="home" className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-slate-950">
@@ -72,8 +74,8 @@ const Hero: React.FC = () => {
                         <div className="w-3 h-3 rounded-full bg-slate-700"></div>
                     </div>
                     <img 
-                        src="https://picsum.photos/seed/webdev/800/600" 
-                        alt="Web Agency Dashboard" 
+                        src={heroImg} 
+                        alt="Astronaut viewing Earth from space" 
                         className="w-full h-auto object-cover opacity-90 hover:opacity-100 transition-opacity"
                     />
                     

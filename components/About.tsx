@@ -2,6 +2,8 @@ import React from 'react';
 import RevealOnScroll from './RevealOnScroll';
 import { CheckCircle2 } from 'lucide-react';
 
+const aboutImg = new URL('../sitepictures/builders.jpg', import.meta.url).href;
+
 const About: React.FC = () => {
   return (
     <section id="about" className="py-24 bg-slate-900 overflow-hidden">
@@ -13,11 +15,11 @@ const About: React.FC = () => {
               <div className="relative">
                  <div className="absolute -top-4 -left-4 w-24 h-24 bg-brand-500/20 rounded-full blur-2xl opacity-60"></div>
                  <div className="absolute -bottom-4 -right-4 w-32 h-32 bg-blue-600/20 rounded-full blur-2xl opacity-60"></div>
-                 <img 
-                    src="https://picsum.photos/seed/agency_meeting/600/700" 
-                    alt="Agency Team" 
-                    className="relative rounded-2xl shadow-2xl shadow-slate-950/50 border border-slate-800 z-10 w-full object-cover"
-                 />
+                <img 
+                   src={aboutImg} 
+                   alt="WebLaunch team on-site" 
+                   className="relative rounded-2xl shadow-2xl shadow-slate-950/50 border border-slate-800 z-10 w-full object-cover"
+                />
                  
                  {/* Stat Card */}
                  <div className="absolute -bottom-6 -right-6 lg:right-[-20px] bg-slate-800 border border-slate-700 text-white p-6 rounded-xl shadow-xl z-20 max-w-[200px]">
@@ -33,7 +35,7 @@ const About: React.FC = () => {
               <h2 className="text-brand-400 font-semibold tracking-wide uppercase text-sm mb-2">About WebLaunch</h2>
               <h3 className="text-3xl md:text-4xl font-bold text-white mb-6">More Than Just Code. We Build Legacies.</h3>
               <p className="text-slate-400 text-lg mb-6 leading-relaxed">
-                Founded in 2020, WebLaunch was born from a simple idea: websites should be beautiful, functional, and profitable. We bridge the gap between creative design and technical engineering.
+                Founded in 2024, WebLaunch was born from a simple idea: websites should be beautiful, functional, and profitable. We bridge the gap between creative design and technical engineering.
               </p>
               <p className="text-slate-400 text-lg mb-8 leading-relaxed">
                 Our team of digital artisans cares deeply about pixels, code quality, and your bottom line. We don't just hand over a website; we partner with you to ensure your digital success.
