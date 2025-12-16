@@ -19,12 +19,20 @@ const Contact: React.FC = () => {
               </p>
               
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <button className="px-8 py-4 rounded-full bg-brand-600 text-white font-semibold hover:bg-brand-500 transition-all flex items-center justify-center gap-2 transform hover:scale-105 shadow-lg shadow-brand-900/50">
+                <a
+                  href="https://wa.me/447483365531"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-8 py-4 rounded-full bg-brand-600 text-white font-semibold hover:bg-brand-500 transition-all flex items-center justify-center gap-2 transform hover:scale-105 shadow-lg shadow-brand-900/50"
+                >
                    Book a Free Strategy Call <ArrowRight className="w-5 h-5" />
-                </button>
-                <button className="px-8 py-4 rounded-full bg-slate-800 text-white border border-slate-700 font-semibold hover:bg-slate-700 transition-all flex items-center justify-center gap-2">
+                </a>
+                <a
+                  href="mailto:ecommohsin@gmail.com"
+                  className="px-8 py-4 rounded-full bg-slate-800 text-white border border-slate-700 font-semibold hover:bg-slate-700 transition-all flex items-center justify-center gap-2"
+                >
                    <Mail className="w-5 h-5" /> Email Us
-                </button>
+                </a>
               </div>
             </div>
           </div>

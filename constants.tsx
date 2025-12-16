@@ -70,7 +70,7 @@ export const PROJECTS: Project[] = [
     category: 'Home Services',
     image: pureservicesImg,
     tags: ['Home', 'Repairs', 'Services'],
-    url: 'https://pureservicesdale.vercel.app/',
+    url: 'https://www.pureservices.site/',
   },
   {
     id: 2,
@@ -78,7 +78,7 @@ export const PROJECTS: Project[] = [
     category: 'Cafe & Patisserie',
     image: vanillapodImg,
     tags: ['Cafe', 'Food', 'Local'],
-    url: 'https://example.com/luxe-interiors',
+    url: 'https://thevanillacafe.vercel.app/',
   },
   {
     id: 3,
